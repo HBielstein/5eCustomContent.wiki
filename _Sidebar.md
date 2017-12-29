@@ -20,53 +20,25 @@
 <!-- Items -->
 <details>
 <summary> Items </summary>
+
   * Weapons
   * Objects
   * Trinkets
-</details>
-&nbsp;
-
-
-<!-- Broad Topics -->
-<details>
-<summary> Broad Topics </summary>
-
-</details>
-&nbsp;
-
-<!-- Minor Characters -->
-<details>
-<summary> Minor Characters </summary>
 
 </details>
 &nbsp;
 
 
-
-<!-- LOCATIONS -->
+<!-- Races -->
 <details>
-<summary> Locations </summary>
-
-<details>
-<summary> Tor </summary>
-
-</details>
-
-<details>
-<summary> Emon </summary>
-
-</details>
+<summary> Races </summary>
 
 </details>
 &nbsp;
 
-
-
-<!-- SEASON SUMMARIES -->
+<!-- Classes/Abilities -->
 <details>
-<summary> Season Summaries </summary>
-
-  * [Season 1](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-1-Summary)
-  * [Season 2](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-2-Summary)
+<summary> Classes/Abilities </summary>
 
 </details>
+&nbsp;
