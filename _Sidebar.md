@@ -1,0 +1,72 @@
+<!-- Please follow this convention when adding new topics to the side bar (ignore comment tag): -->
+
+<!-- TITLE                                   -->
+<!-- <details>                               -->
+<!-- <summary> TITLE </summary>              -->
+   
+<!--  * Page 1                               -->
+<!--  * Page 2                               -->
+
+<!-- </details>                              -->
+
+
+
+
+
+<!-- ------------ACTUAL CODE BELOW------------ -->
+
+
+
+<!-- Items -->
+<details>
+<summary> Items </summary>
+  * Weapons
+  * Objects
+  * Trinkets
+</details>
+&nbsp;
+
+
+<!-- Broad Topics -->
+<details>
+<summary> Broad Topics </summary>
+
+</details>
+&nbsp;
+
+<!-- Minor Characters -->
+<details>
+<summary> Minor Characters </summary>
+
+</details>
+&nbsp;
+
+
+
+<!-- LOCATIONS -->
+<details>
+<summary> Locations </summary>
+
+<details>
+<summary> Tor </summary>
+
+</details>
+
+<details>
+<summary> Emon </summary>
+
+</details>
+
+</details>
+&nbsp;
+
+
+
+<!-- SEASON SUMMARIES -->
+<details>
+<summary> Season Summaries </summary>
+
+  * [Season 1](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-1-Summary)
+  * [Season 2](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-2-Summary)
+
+</details>
